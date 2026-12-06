@@ -7,6 +7,8 @@
 * **Integrantes:**
   * [Alison Veronica Cabral Rodríguez] - [220593]
   * [Yahir Cruz Lopez] - [221296] (si aplica)
+* **Fecha entrega:**
+* *[07- DICIEMBRE-2027]
 
 
 ## Descripción
@@ -20,5 +22,8 @@ ACTIVIDAD QUE SE DEJO EN CLASE SOBRE LOS CONCEPTOS TEORICOS DE LOS ALGORITMOS GE
 6. FITNEES/APITUD.
 7. SELECCION NATURAL.
 8. VARIACION. 
+
+- carga y la prueba de código.
+- Presentación de los temas y de código. 
 
 
