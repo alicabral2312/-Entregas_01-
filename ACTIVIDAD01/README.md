@@ -6,7 +6,7 @@
 
 - **Alison Verónica Cabral Rodríguez**
 - **Yahir Cruz López**
-- **Joselyn Guadalupe Salvador Rivera**
+
 
 ## Matrículas
 
