@@ -8,7 +8,7 @@
   * [Alison Veronica Cabral Rodríguez] - [220593]
   * [Yahir Cruz Lopez] - [221296] (si aplica)
 * **Fecha entrega:**
-* *[07- DICIEMBRE-2027]
+* [07- DICIEMBRE-2027]
 
 
 ## Descripción
